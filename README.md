@@ -28,3 +28,9 @@ Ingresa el dominio (con o sin `https://`) y elige las opciones del menú.
 
 ## Licencia
 MIT. Ver `LICENSE`.
+
+fotos de la herraienta <img width="1299" height="804" alt="Captura de pantalla 2025-08-07 215302" src="https://github.com/user-attachments/assets/2d829aaf-39b9-4a6f-b6f4-f55f20a7bfac" />
+<img width="1314" height="809" alt="Captura de pantalla 2025-08-07 215152" src="https://github.com/user-attachments/assets/037a0d11-43ad-4a60-ac72-5970d50ac6fb" />
+
+
+
