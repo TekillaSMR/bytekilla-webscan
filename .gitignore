@@ -1,0 +1,12 @@
+# OS / editor
+.DS_Store
+*.swp
+*.swo
+*.tmp
+
+# Python virtualenvs (por si agregas scripts)
+venv/
+.env/
+
+# Logs
+*.log
